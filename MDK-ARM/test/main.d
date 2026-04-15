@@ -1,40 +1,31 @@
-test\main.o: ../Src/main.c
-test\main.o: ../Inc/main.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
-test\main.o: ../Inc/stm32f1xx_hal_conf.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h
-test\main.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h
-test\main.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h
-test\main.o: ../Drivers/CMSIS/Include/core_cm3.h
-test\main.o: D:\ARM\ARMCC\Bin\..\include\stdint.h
-test\main.o: ../Drivers/CMSIS/Include/cmsis_version.h
-test\main.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
-test\main.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
-test\main.o: ../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
-test\main.o: D:\ARM\ARMCC\Bin\..\include\stddef.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_tim_ex.h
-test\main.o: ../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h
-test\main.o: ../Inc/gpio.h
-test\main.o: D:\ARM\ARMCC\Bin\..\include\math.h
-test\main.o: D:\ARM\ARMCC\Bin\..\include\stdio.h
-test\main.o: ../Src/../Drivers/BSP/LED/LED.h
-test\main.o: ../Src/../Drivers/BSP/KEY/KEY.h
-test\main.o: ../Src/../Drivers/BSP/EXTI/EXTI.h
-test\main.o: ../Src/../Drivers/BSP/OLED/OLED.h
-test\main.o: ../Src/../Drivers/BSP/PWM/PWM.h
-test\main.o: ../Src/../Drivers/BSP/Delay/Delay.h
-test\main.o: ../Src/../Drivers/BSP/PWM/GTIM.h
+test/main.o: ..\Src\main.c ..\Inc\main.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal.h \
+  ..\Inc\stm32f1xx_hal_conf.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_rcc.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h \
+  ..\Drivers\CMSIS\Device\ST\STM32F1xx\Include\stm32f1xx.h \
+  ..\Drivers\CMSIS\Device\ST\STM32F1xx\Include\stm32f103xb.h \
+  ..\Drivers\CMSIS\Include\core_cm3.h \
+  ..\Drivers\CMSIS\Device\ST\STM32F1xx\Include\system_stm32f1xx.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_rcc_ex.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_gpio.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_gpio_ex.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_exti.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_dma.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_dma_ex.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_cortex.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_flash.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_flash_ex.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_pwr.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_tim.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_tim_ex.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_uart.h ..\Inc\gpio.h \
+  ..\Src\..\Drivers\BSP\LED\LED.h \
+  ..\Src\..\Drivers\BSP\LED\..\..\..\Inc\main.h \
+  ..\Src\..\Drivers\BSP\KEY\KEY.h \
+  ..\Src\..\Drivers\BSP\KEY\..\..\..\Inc\main.h \
+  ..\Src\..\Drivers\BSP\EXTI\EXTI.h ..\Src\..\Drivers\BSP\OLED\OLED.h \
+  ..\Src\..\Drivers\BSP\PWM\PWM.h ..\Src\..\Drivers\BSP\Delay\Delay.h \
+  ..\Src\..\Drivers\BSP\PWM\GTIM.h ..\Inc\..\Drivers\BSP\OLED\OLED.h \
+  ..\Src\..\Drivers\BSP\DMA\DMA.h
