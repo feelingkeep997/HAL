@@ -15,6 +15,9 @@ test/main.o: ..\Src\main.c ..\Inc\main.h \
   ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_dma.h \
   ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_dma_ex.h \
   ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_cortex.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_adc.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_adc_ex.h \
+  ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_dac.h \
   ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_flash.h \
   ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_flash_ex.h \
   ..\Drivers\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_pwr.h \
@@ -27,5 +30,4 @@ test/main.o: ..\Src\main.c ..\Inc\main.h \
   ..\Src\..\Drivers\BSP\KEY\..\..\..\Inc\main.h \
   ..\Src\..\Drivers\BSP\EXTI\EXTI.h ..\Src\..\Drivers\BSP\OLED\OLED.h \
   ..\Src\..\Drivers\BSP\PWM\PWM.h ..\Src\..\Drivers\BSP\Delay\Delay.h \
-  ..\Src\..\Drivers\BSP\PWM\GTIM.h ..\Inc\..\Drivers\BSP\OLED\OLED.h \
-  ..\Src\..\Drivers\BSP\DMA\DMA.h
+  ..\Src\..\Drivers\BSP\PWM\GTIM.h ..\Inc\..\Drivers\BSP\OLED\OLED.h

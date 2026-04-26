@@ -17,6 +17,8 @@
 "test\stm32f1xx_hal_flash.o"
 "test\stm32f1xx_hal_flash_ex.o"
 "test\stm32f1xx_hal_exti.o"
+"test\stm32f1xx_hal_adc.o"
+"test\stm32f1xx_hal_adc_ex.o"
 "test\system_stm32f1xx.o"
 "test\led.o"
 "test\key.o"
@@ -25,6 +27,7 @@
 "test\delay.o"
 "test\pwm.o"
 "test\gtim.o"
+"test\adc.o"
 "test\dma.o"
 --strict --scatter "test\test.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols

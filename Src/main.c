@@ -11,7 +11,6 @@
 #include "../Drivers/BSP/PWM/PWM.h"
 #include "../Drivers/BSP/Delay/Delay.h"
 #include "../Drivers/BSP/PWM/GTIM.h"
-#include "../Drivers/BSP/DMA/DMA.h"
 
 void SystemClock_Config(void);
 
@@ -30,25 +29,24 @@ int main(void)
   // 初始化OLED并显示测试字符
   OLED_Init();
   OLED_ShowString(1, 1, "cwh");
+  // 初始化PWM (ARR=499, PSC=71 → TIM2时钟1MHz, PWM频率2kHz)
   gtim_pwn_chy_init(500 - 1, 72 - 1);
   gtim_timx_cap_init(65535 - 1, 71);
-
-  dma_init();
-  for (int i = 0; i < 16; i++)
-  {
-    g_start_dma_buf1[i] = i * 111 + 100;
-  }
 
   uint16_t pwm_val = 0;
   float angle = 0;
   char freq_str[16];
-  uint32_t display_index = 0;
 
   while (1)
   {
-    dma_enable_transfer(5);
-    dma_wait_complete();
-    OLED_ShowNum(2, 1, g_receive_dma_buf2[4], 6);
+    sprintf(freq_str, "fx = %.1f", g_freq_hz);
+    OLED_ShowString(2, 1, freq_str);
+
+    pwm_val = (uint16_t)(300 * (sin(angle) + 1.0f) / 2.0f);
+    __HAL_TIM_SET_COMPARE(&gtim_pwn_chy_handle, TIM_CHANNEL_2, pwm_val);
+
+    angle += 0.05f;
+    Delay_ms(20);
   }
 }
 
