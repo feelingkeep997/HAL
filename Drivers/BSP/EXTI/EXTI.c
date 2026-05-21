@@ -86,11 +86,11 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
     {
         if(HAL_GPIO_ReadPin(GPIOA, GPIO_PIN_3) == GPIO_PIN_RESET)
         {
-            led_Open();
+            led1_on();
         }
         else
         {
-            led_close();
+            led1_off();
         }
     }
 }

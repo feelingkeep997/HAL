@@ -1,7 +1,12 @@
 {
   "permissions": {
     "allow": [
-      "WebSearch"
+      "WebSearch",
+      "Bash(python3 -c *)",
+      "Bash(python3 fix_conflicts.py)",
+      "Bash(python fix_conflicts.py)",
+      "Bash(xxd Middlewares/USMART/usmart.c)",
+      "Bash(python -c ' *)"
     ],
     "additionalDirectories": [
       "C:\\Users\\陈闻辉\\.claude"

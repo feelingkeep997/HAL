@@ -32,5 +32,6 @@ test/main.o: ..\Src\main.c ..\Inc\main.h \
   ..\Src\..\Drivers\BSP\KEY\KEY.h \
   ..\Src\..\Drivers\BSP\KEY\..\..\..\Inc\main.h \
   ..\Src\..\Drivers\BSP\EXTI\EXTI.h ..\Src\..\Drivers\BSP\OLED\OLED.h \
-  ..\Src\..\Drivers\BSP\PWM\PWM.h ..\Src\..\Drivers\BSP\Delay\Delay.h \
-  ..\Src\..\Drivers\BSP\PWM\GTIM.h ..\Inc\..\Drivers\BSP\OLED\OLED.h
+  ..\Src\..\Drivers\BSP\PWM\PWM.h ..\Drivers\.\SYSTEM\delay\delay.h \
+  ..\Drivers\.\SYSTEM\sys\sys.h ..\Src\..\Drivers\BSP\TIMER\btim.h \
+  ..\Drivers\.\SYSTEM\usart\usart.h ..\Src\freertos_demo.h

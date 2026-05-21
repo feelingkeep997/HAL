@@ -21,6 +21,12 @@
 /* 包含头文件 ----------------------------------------------------------------*/
 #include "main.h"
 #include "stm32f1xx_it.h"
+
+/*导入sys.h头文件*/
+#include"./SYSTEM/SYS/sys.h"
+
+/* FreeRTOS - SysTick_Handler is in delay.c */
+
 /* 私有包含 ------------------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 /* USER CODE END Includes */
@@ -142,6 +148,8 @@ void UsageFault_Handler(void)
 /**
   * @brief 此函数处理通过 SWI 指令的系统服务调用
   */
+
+#if(!SYS_SUPPORT_OS)
 void SVC_Handler(void)
 {
   /* USER CODE BEGIN SVCall_IRQn 0 */
@@ -151,7 +159,7 @@ void SVC_Handler(void)
 
   /* USER CODE END SVCall_IRQn 1 */
 }
-
+#endif
 /**
   * @brief 此函数处理调试监视器
   */
@@ -168,6 +176,7 @@ void DebugMon_Handler(void)
 /**
   * @brief 此函数处理系统服务的可挂起请求
   */
+#if(!SYS_SUPPORT_OS)
 void PendSV_Handler(void)
 {
   /* USER CODE BEGIN PendSV_IRQn 0 */
@@ -177,21 +186,11 @@ void PendSV_Handler(void)
 
   /* USER CODE END PendSV_IRQn 1 */
 }
-
+#endif
 /**
   * @brief 此函数处理系统滴答定时器
   */
-void SysTick_Handler(void)
-{
-  /* USER CODE BEGIN SysTick_IRQn 0 */
-
-  /* USER CODE END SysTick_IRQn 0 */
-  HAL_IncTick();
-  /* USER CODE BEGIN SysTick_IRQn 1 */
-
-  /* USER CODE END SysTick_IRQn 1 */
-}
-
+/* SysTick_Handler is defined in delay.c when SYS_SUPPORT_OS=1 */
 /******************************************************************************/
 /* STM32F1xx 外设中断处理程序                                                */
 /* 在此处添加所用外设的中断处理程序                                          */
